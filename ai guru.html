@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website MateAi - Daftar AI</title>
+    <!-- Menggunakan Font Google agar lebih modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ai.css" />
+</head>
+<body class="bdguru">
+    <header class="header-utama" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="brand-logo">
+                <img id="gml" src="gambar/Logo Kelompok.png" alt="Logo MateAI" class="logo-img" onerror="this.src='https://via.placeholder.com/45/fbbf24/0f172a?text=M'">
+                <div class="brand-text">
+                    <h2 class="brand-title">MATE<span>AI</span></h2>
+                    <p class="brand-subtitle">Platform Belajar Matematika & AI</p>
+                </div>
+            </a>
+
+            <!-- Tombol Hamburger untuk Mobile -->
+            <button class="hamburger" id="hamburger-btn" aria-label="Buka Menu">
+                <span class="garis"></span>
+                <span class="garis"></span>
+                <span class="garis"></span>
+            </button>
+
+            <!-- Menu Navigasi -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="matematika.html" class="aktif">Matematika</a></li>
+                    <li><a href="ai guru.html">Daftar Ai</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <span class="hero-badge">Direktori Teknologi Pendidikan</span>
+            <h1>Eksplorasi AI Spesialis untuk Membantu Tugas Mengajar</h1>
+            <p class="hero-subtitle">
+                Kumpulan alat kecerdasan buatan (AI) pilihan dengan keahlian khusus—mulai dari pembuatan soal otomatis, penyusunan modul ajar, hingga media presentasi interaktif. Lengkap dengan <strong>Prompt Template</strong> siap pakai.</br>Di bawah ini contoh kecil isi AI website MATEAI.
+            </p>
+        </section>
+
+        <!-- Search & Filter Section -->
+        <section class="control-section">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Cari nama AI, fungsi (misal: RPP, kuis, slide)..."/>
+            </div>
+
+            <!-- Kategori AI -->
+            <div class="category-container">
+                <button class="cardguru active-card" data-category="Semua">Semua AI</button>
+                <button class="cardguru" data-category="Soal">Soal</button>
+                <button class="cardguru" data-category="Materi">Materi</button>
+                <button class="cardguru" data-category="Presentasi">Presentasi</button>
+            </div>
+        </section>
+
+        <!-- Container Hasil AI -->
+        <section id="aiContainer" class="ai-grid"></section>
+    </main>
+
+    <!-- Modal Pop-up untuk Prompt Template -->
+    <div id="promptModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Prompt Template</h3>
+                <button id="closeModal" class="close-btn">&times;</button>
+            </div>
+            <p class="modal-desc">Salin template perintah (prompt) di bawah ini dan tempelkan ke dalam AI pilihan Anda:</p>
+            <div class="prompt-box">
+                <pre id="modalPromptText"></pre>
+            </div>
+            <div class="modal-footer">
+                <a id="modalVisitLink" href="#" target="_blank" class="btn-outline">Kunjungi Website AI ↗</a>
+                <button id="copyPromptBtn" class="btn-primary">Salin Prompt</button>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="ftguru">
+        <p>&copy; 2026 Website MateAi. Dikembangkan oleh <a href="https://www.instagram.com/lisankashaa?igsh=ZHAwbXU3ZDdnNzFo" target="_blank">@lisankashaa</a></p>
+    </footer>
+
+    <script src="ai.js"></script>
+</body>
+</html>

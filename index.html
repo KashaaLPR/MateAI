@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>MateAI - Belajar Matematika & Eksplorasi AI</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono untuk Kode -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Hubungkan file CSS Eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navbar Utama -->
+    <header class="header-utama">
+        <div class="container navbar-container">
+            <a href="index.html" class="brand-logo">
+                <img id="gml" src="gambar/Logo Kelompok.png" alt="Logo MateAI" class="logo-img" onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='flex';">
+                <div id="logo-fallback" class="logo-icon-fallback" style="display: none;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <h2 class="brand-title">MATE<span>AI</span></h2>
+                    <p class="brand-subtitle">Platform Belajar Matematika & AI</p>
+                </div>
+            </a>
+
+            <!-- Toggle Hamburger Menu Mobile -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">
+            <label for="menu-toggle" class="hamburger" aria-label="Buka Menu Navigasi">
+                <span class="garis"></span>
+                <span class="garis"></span>
+                <span class="garis"></span>
+            </label>
+
+            <!-- Menu Navigasi -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="aktif">Beranda</a></li>
+                    <li class="dropdown">
+                        <a href="matematika.html">Matematika</a>
+                    </li>
+                    <li><a href="ai guru.html">Daftar AI</a></li>
+                    <li><a href="about.html">Tentang</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <span class="hero-badge">🚀 Platform Pembelajaran Masa Depan</span>
+                    <h1>Kuasai Matematika & Manfaatkan AI dengan Mudah</h1>
+                    <p>Platform edukasi modern yang memadukan konsep matematika interaktif serta daftar rekomendasi AI terbaik lengkap dengan contoh prompt siap pakai untuk meningkatkan produktivitas Anda.</p>
+                    <div class="hero-buttons">
+                        <a href="#keunggulan" class="tombol tombol-ghost">Kenapa MateAI? ↓</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tawaran">
+            <h1>Kami menawarkan website belajar matematika dan daftar Ai</h1>
+            <p>Banyak murid yang kesulitan belajar matematika karena tidak tahu gambaran rumus tersebut.</p>
+            <P>Website ini membantu murid menerima rumus dengan gambaran nyata.</P>
+        </section>
+
+        <!-- Section Keunggulan / Alasan -->
+        <section id="keunggulan" class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Eksklusif & Terarah</span>
+                    <h2>Kenapa Perlu Menggunakan Website Ini?</h2>
+                    <p>Dirancang khusus untuk mendampingi proses belajar siswa agar lebih bermakna dan relevan.</p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">🏫</div>
+                        <h3>Khusus Pelajar SMKN 2 Klaten</h3>
+                        <p>Website ini khusus dikembangkan untuk menunjang kebutuhan belajar pelajar SMKN 2 Klaten.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">👨‍🏫</div>
+                        <h3>Materi Langsung dari Guru</h3>
+                        <p>Inti materi diberikan dan dikurasi langsung oleh Bapak/Ibu guru SMKN 2 Klaten sehingga terjamin akurasinya.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🧠</div>
+                        <h3>Melatih Berpikir Kritis</h3>
+                        <p>Web ini bertujuan mengajak Anda berpikir kritis dan analitis dalam setiap pembelajaran matematika.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h3>Paham Konsep, Bukan Hafalan</h3>
+                        <p>Bukan sekadar menghafal rumus, melainkan memahami alur logika di balik terbentuknya rumus tersebut.</p>
+                    </article>
+
+                    <article class="feature-card feature-card-wide">
+                        <div class="feature-icon">🌍</div>
+                        <h3>Penerapan di Kehidupan Nyata</h3>
+                        <p>Membantu Anda mengetahui fungsi nyata dari setiap rumus matematika dalam menyelesaikan masalah sehari-hari maupun dunia kerja.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Sederhana -->
+    <footer class="footer-utama">
+        <div class="container footer-container">
+            <p>&copy; 2026 <strong>MateAI</strong> — SMKN 2 Klaten. Dibuat untuk masa depan pendidikan.</p>
+        </div>
+    </footer>
+
+    <!-- Hubungkan File JavaScript Anda -->
+    <script src="script.js"></script>
+</body>
+</html>
